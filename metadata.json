@@ -1,0 +1,6 @@
+{
+  "name": "Capaian Kinerja Kejaksaan Negeri Tarakan",
+  "description": "Sistem Informasi Pemantauan Realisasi Anggaran, Capaian Kinerja Output, dan POK / RKA Rincian Kertas Kerja Belanja Kejaksaan Negeri Tarakan dengan integrasi Google Spreadsheet untuk Admin Bendahara dan akses edit multi-admin bidang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
